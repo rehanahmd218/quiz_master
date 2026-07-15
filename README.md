@@ -1,3 +1,7 @@
+
+
+
+
 # 🏆 QuizMaster Pro
 
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
@@ -7,7 +11,7 @@ A feature-rich, highly customizable quiz application built with Flutter. QuizMas
 
 ## 🎥 Video Demo
 
-*(Upload your video demo here)*
+https://github.com/user-attachments/assets/f85202d4-1b9e-4dee-b915-6c52f0d8a6e7
 
 ## ✨ Key Features
 
