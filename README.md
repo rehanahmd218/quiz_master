@@ -1,15 +1,15 @@
-# QuizMaster Pro
+# 🏆 QuizMaster Pro
 
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
 
 A feature-rich, highly customizable quiz application built with Flutter. QuizMaster Pro offers a beautiful, responsive user interface with dynamic theming and an engaging interactive learning experience.
 
-## Video Demo
+## 🎥 Video Demo
 
 *(Upload your video demo here)*
 
-## Key Features
+## ✨ Key Features
 
 - **Dynamic Theming:** Switch seamlessly between Dark and Light modes. Choose from custom curated theme presets including *Neon*, *Sunset*, and *Ocean*.
 - **Comprehensive Quiz Experience:** Take quizzes across different categories with adjustable difficulty levels (Beginner, Intermediate, Advanced).
@@ -19,7 +19,7 @@ A feature-rich, highly customizable quiz application built with Flutter. QuizMas
 - **Bookmarking:** Save specific questions to practice them later.
 - **Engaging UI/UX:** Smooth animations, custom gradient scaffolds, and celebratory confetti effects upon quiz completion.
 
-## Technologies & Architecture
+## 🛠️ Technologies & Architecture
 
 - **Framework:** Flutter (Dart)
 - **State Management:** Riverpod (`flutter_riverpod`) for robust, scalable, and reactive state management.
@@ -30,7 +30,7 @@ A feature-rich, highly customizable quiz application built with Flutter. QuizMas
   - State notifiers for managing business logic.
   - Dumb UI components (Widgets) driven by state.
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 lib/
@@ -41,12 +41,12 @@ lib/
 └── widgets/    # Reusable UI components (GradientScaffold, custom cards)
 ```
 
-## Privacy & Security
+## 🔒 Privacy & Security
 
 - **Local Storage:** All user progress, streaks, and bookmarks are currently managed within the app's state. 
 - **Data Collection:** QuizMaster Pro does not collect or transmit personal identifiable information (PII) to external servers. It is fully functional offline.
 
-## Getting Started
+## 🚀 Getting Started
 
 1. Clone the repository.
 2. Run `flutter pub get` to fetch dependencies.
