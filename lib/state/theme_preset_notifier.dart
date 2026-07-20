@@ -3,7 +3,7 @@ import 'package:quiz_master/models/theme_preset.dart';
 
 class ThemePresetNotifier extends Notifier<ThemePreset> {
   @override
-  ThemePreset build() => ThemePreset.neon;
+  ThemePreset build() => ThemePreset.ocean;
 
   void setPreset(ThemePreset preset) {
     state = preset;
